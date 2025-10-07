@@ -13,7 +13,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      <div className="navbar-logo">ALBUMS</div>
+      <div className="navbar-logo">ÁLBUNS</div>
       <div className="navbar-actions">
         <button
           className="theme-toggle"

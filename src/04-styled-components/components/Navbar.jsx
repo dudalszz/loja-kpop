@@ -109,7 +109,7 @@ const Navbar = () => {
 
   return (
     <Nav>
-      <Logo>ALBUMS</Logo>
+      <Logo>ÁLBUNS</Logo>
       <Actions>
         <ThemeButton
           onClick={toggleTheme}

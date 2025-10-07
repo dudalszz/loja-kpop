@@ -9,7 +9,7 @@ const Navbar = () => {
 
   return (
     <nav className={styles.navbar}>
-      <div className={styles.navbarLogo}>ALBUMS</div>
+      <div className={styles.navbarLogo}>ÁLBUNS</div>
       <div className={styles.navbarActions}>
         <button
           className={styles.themeToggle}
